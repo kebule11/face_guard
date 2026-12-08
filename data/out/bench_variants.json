@@ -1,0 +1,254 @@
+[
+  {
+    "model": "scrfd",
+    "variant": "dyn_int8.onnx",
+    "threads": 1,
+    "p50": 284.54,
+    "size_kb": 692.5
+  },
+  {
+    "model": "scrfd",
+    "variant": "dyn_int8.onnx",
+    "threads": 4,
+    "p50": 127.24,
+    "size_kb": 692.5
+  },
+  {
+    "model": "scrfd",
+    "variant": "pc_all.onnx",
+    "threads": 1,
+    "p50": 18.58,
+    "size_kb": 771.3
+  },
+  {
+    "model": "scrfd",
+    "variant": "pc_all.onnx",
+    "threads": 4,
+    "p50": 7.75,
+    "size_kb": 771.3
+  },
+  {
+    "model": "scrfd",
+    "variant": "pc_conv.onnx",
+    "threads": 1,
+    "p50": 24.73,
+    "size_kb": 778.4
+  },
+  {
+    "model": "scrfd",
+    "variant": "pc_conv.onnx",
+    "threads": 4,
+    "p50": 11.58,
+    "size_kb": 778.4
+  },
+  {
+    "model": "scrfd",
+    "variant": "pc_ops.onnx",
+    "threads": 1,
+    "p50": 24.32,
+    "size_kb": 778.4
+  },
+  {
+    "model": "scrfd",
+    "variant": "pc_ops.onnx",
+    "threads": 4,
+    "p50": 11.12,
+    "size_kb": 778.4
+  },
+  {
+    "model": "scrfd",
+    "variant": "pc_ops_pct.onnx",
+    "threads": 1,
+    "p50": 24.57,
+    "size_kb": 778.4
+  },
+  {
+    "model": "scrfd",
+    "variant": "pc_ops_pct.onnx",
+    "threads": 4,
+    "p50": 11.23,
+    "size_kb": 778.4
+  },
+  {
+    "model": "scrfd",
+    "variant": "pt_ops.onnx",
+    "threads": 1,
+    "p50": 25.3,
+    "size_kb": 709.5
+  },
+  {
+    "model": "scrfd",
+    "variant": "pt_ops.onnx",
+    "threads": 4,
+    "p50": 11.09,
+    "size_kb": 709.5
+  },
+  {
+    "model": "edgeface",
+    "variant": "dyn_int8.onnx",
+    "threads": 1,
+    "p50": 5.93,
+    "size_kb": 1584.4
+  },
+  {
+    "model": "edgeface",
+    "variant": "dyn_int8.onnx",
+    "threads": 4,
+    "p50": 5.99,
+    "size_kb": 1584.4
+  },
+  {
+    "model": "edgeface",
+    "variant": "pc_all.onnx",
+    "threads": 1,
+    "p50": 3.28,
+    "size_kb": 1950.6
+  },
+  {
+    "model": "edgeface",
+    "variant": "pc_all.onnx",
+    "threads": 4,
+    "p50": 3.19,
+    "size_kb": 1950.6
+  },
+  {
+    "model": "edgeface",
+    "variant": "pc_conv.onnx",
+    "threads": 1,
+    "p50": 2.42,
+    "size_kb": 4782.0
+  },
+  {
+    "model": "edgeface",
+    "variant": "pc_conv.onnx",
+    "threads": 4,
+    "p50": 1.77,
+    "size_kb": 4782.0
+  },
+  {
+    "model": "edgeface",
+    "variant": "pc_ops.onnx",
+    "threads": 1,
+    "p50": 2.16,
+    "size_kb": 1657.0
+  },
+  {
+    "model": "edgeface",
+    "variant": "pc_ops.onnx",
+    "threads": 4,
+    "p50": 1.89,
+    "size_kb": 1657.0
+  },
+  {
+    "model": "edgeface",
+    "variant": "pc_ops_pct.onnx",
+    "threads": 1,
+    "p50": 2.15,
+    "size_kb": 1657.0
+  },
+  {
+    "model": "edgeface",
+    "variant": "pc_ops_pct.onnx",
+    "threads": 4,
+    "p50": 2.06,
+    "size_kb": 1657.0
+  },
+  {
+    "model": "edgeface",
+    "variant": "pt_ops.onnx",
+    "threads": 1,
+    "p50": 2.19,
+    "size_kb": 1602.5
+  },
+  {
+    "model": "edgeface",
+    "variant": "pt_ops.onnx",
+    "threads": 4,
+    "p50": 1.9,
+    "size_kb": 1602.5
+  },
+  {
+    "model": "minifas",
+    "variant": "dyn_int8.onnx",
+    "threads": 1,
+    "p50": 14.73,
+    "size_kb": 555.0
+  },
+  {
+    "model": "minifas",
+    "variant": "dyn_int8.onnx",
+    "threads": 4,
+    "p50": 8.2,
+    "size_kb": 555.0
+  },
+  {
+    "model": "minifas",
+    "variant": "pc_all.onnx",
+    "threads": 1,
+    "p50": 2.12,
+    "size_kb": 640.3
+  },
+  {
+    "model": "minifas",
+    "variant": "pc_all.onnx",
+    "threads": 4,
+    "p50": 1.66,
+    "size_kb": 640.3
+  },
+  {
+    "model": "minifas",
+    "variant": "pc_conv.onnx",
+    "threads": 1,
+    "p50": 2.14,
+    "size_kb": 830.2
+  },
+  {
+    "model": "minifas",
+    "variant": "pc_conv.onnx",
+    "threads": 4,
+    "p50": 1.55,
+    "size_kb": 830.2
+  },
+  {
+    "model": "minifas",
+    "variant": "pc_ops.onnx",
+    "threads": 1,
+    "p50": 2.2,
+    "size_kb": 640.3
+  },
+  {
+    "model": "minifas",
+    "variant": "pc_ops.onnx",
+    "threads": 4,
+    "p50": 1.54,
+    "size_kb": 640.3
+  },
+  {
+    "model": "minifas",
+    "variant": "pc_ops_pct.onnx",
+    "threads": 1,
+    "p50": 2.19,
+    "size_kb": 640.3
+  },
+  {
+    "model": "minifas",
+    "variant": "pc_ops_pct.onnx",
+    "threads": 4,
+    "p50": 1.76,
+    "size_kb": 640.3
+  },
+  {
+    "model": "minifas",
+    "variant": "pt_ops.onnx",
+    "threads": 1,
+    "p50": 2.11,
+    "size_kb": 574.1
+  },
+  {
+    "model": "minifas",
+    "variant": "pt_ops.onnx",
+    "threads": 4,
+    "p50": 1.6,
+    "size_kb": 574.1
+  }
+]

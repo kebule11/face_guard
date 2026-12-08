@@ -1,0 +1,128 @@
+[
+  {
+    "model": "scrfd_500m_kps.onnx",
+    "size_kb": 2465.6,
+    "threads": 1,
+    "input": [
+      1,
+      3,
+      640,
+      640
+    ],
+    "p50": 18.65,
+    "p95": 20.75,
+    "mean": 18.75
+  },
+  {
+    "model": "scrfd_500m_kps.onnx",
+    "size_kb": 2465.6,
+    "threads": 2,
+    "input": [
+      1,
+      3,
+      640,
+      640
+    ],
+    "p50": 10.27,
+    "p95": 12.32,
+    "mean": 10.61
+  },
+  {
+    "model": "scrfd_500m_kps.onnx",
+    "size_kb": 2465.6,
+    "threads": 4,
+    "input": [
+      1,
+      3,
+      640,
+      640
+    ],
+    "p50": 6.42,
+    "p95": 8.79,
+    "mean": 6.77
+  },
+  {
+    "model": "edgeface_xxs.onnx",
+    "size_kb": 5017.6,
+    "threads": 1,
+    "input": [
+      1,
+      3,
+      112,
+      112
+    ],
+    "p50": 2.53,
+    "p95": 2.96,
+    "mean": 2.54
+  },
+  {
+    "model": "edgeface_xxs.onnx",
+    "size_kb": 5017.6,
+    "threads": 2,
+    "input": [
+      1,
+      3,
+      112,
+      112
+    ],
+    "p50": 2.58,
+    "p95": 3.13,
+    "mean": 2.61
+  },
+  {
+    "model": "edgeface_xxs.onnx",
+    "size_kb": 5017.6,
+    "threads": 4,
+    "input": [
+      1,
+      3,
+      112,
+      112
+    ],
+    "p50": 2.34,
+    "p95": 3.12,
+    "mean": 2.42
+  },
+  {
+    "model": "minifasnetv2.onnx",
+    "size_kb": 1702.6,
+    "threads": 1,
+    "input": [
+      1,
+      3,
+      80,
+      80
+    ],
+    "p50": 1.89,
+    "p95": 2.06,
+    "mean": 1.89
+  },
+  {
+    "model": "minifasnetv2.onnx",
+    "size_kb": 1702.6,
+    "threads": 2,
+    "input": [
+      1,
+      3,
+      80,
+      80
+    ],
+    "p50": 1.4,
+    "p95": 1.58,
+    "mean": 1.42
+  },
+  {
+    "model": "minifasnetv2.onnx",
+    "size_kb": 1702.6,
+    "threads": 4,
+    "input": [
+      1,
+      3,
+      80,
+      80
+    ],
+    "p50": 1.11,
+    "p95": 1.81,
+    "mean": 1.22
+  }
+]

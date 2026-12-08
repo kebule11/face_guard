@@ -1,0 +1,108 @@
+{
+  "edgeface": [
+    {
+      "variant": "dyn_int8.onnx",
+      "size_kb": 1584.4,
+      "n": 11,
+      "cos_min": 0.9372,
+      "cos_mean": 0.954,
+      "cos_p5": 0.9416,
+      "pair_max_abs_diff": 0.0833
+    },
+    {
+      "variant": "pc_all.onnx",
+      "size_kb": 1950.6,
+      "n": 11,
+      "cos_min": -0.0819,
+      "cos_mean": 0.0624,
+      "cos_p5": -0.0588,
+      "pair_max_abs_diff": 0.5917
+    },
+    {
+      "variant": "pc_conv.onnx",
+      "size_kb": 4782.0,
+      "n": 11,
+      "cos_min": 0.9388,
+      "cos_mean": 0.9515,
+      "cos_p5": 0.9402,
+      "pair_max_abs_diff": 0.0719
+    },
+    {
+      "variant": "pc_ops.onnx",
+      "size_kb": 1657.0,
+      "n": 11,
+      "cos_min": 0.864,
+      "cos_mean": 0.9096,
+      "cos_p5": 0.8765,
+      "pair_max_abs_diff": 0.1302
+    },
+    {
+      "variant": "pc_ops_pct.onnx",
+      "size_kb": 1657.0,
+      "n": 11,
+      "cos_min": 0.827,
+      "cos_mean": 0.9058,
+      "cos_p5": 0.8539,
+      "pair_max_abs_diff": 0.138
+    },
+    {
+      "variant": "pt_ops.onnx",
+      "size_kb": 1602.5,
+      "n": 11,
+      "cos_min": 0.8543,
+      "cos_mean": 0.8911,
+      "cos_p5": 0.8596,
+      "pair_max_abs_diff": 0.1548
+    }
+  ],
+  "minifas": [
+    {
+      "variant": "dyn_int8.onnx",
+      "size_kb": 555.0,
+      "n": 3,
+      "dev_mean": 0.0232,
+      "dev_max": 0.0641,
+      "agree": 3
+    },
+    {
+      "variant": "pc_all.onnx",
+      "size_kb": 640.3,
+      "n": 3,
+      "dev_mean": 0.0006,
+      "dev_max": 0.0016,
+      "agree": 3
+    },
+    {
+      "variant": "pc_conv.onnx",
+      "size_kb": 830.2,
+      "n": 3,
+      "dev_mean": 0.0006,
+      "dev_max": 0.0015,
+      "agree": 3
+    },
+    {
+      "variant": "pc_ops.onnx",
+      "size_kb": 640.3,
+      "n": 3,
+      "dev_mean": 0.0006,
+      "dev_max": 0.0016,
+      "agree": 3
+    },
+    {
+      "variant": "pc_ops_pct.onnx",
+      "size_kb": 640.3,
+      "n": 3,
+      "dev_mean": 0.0005,
+      "dev_max": 0.0011,
+      "agree": 3
+    },
+    {
+      "variant": "pt_ops.onnx",
+      "size_kb": 574.1,
+      "n": 3,
+      "dev_mean": 0.0279,
+      "dev_max": 0.0793,
+      "agree": 3
+    }
+  ]
+}

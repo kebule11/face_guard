@@ -1,0 +1,157 @@
+[
+  {
+    "name": "scrfd_fp32 存在",
+    "status": "PASS",
+    "detail": "D:\\dev\\models\\insightface\\scrfd_500m_kps.onnx (2465.6 KB)"
+  },
+  {
+    "name": "scrfd_int8 存在",
+    "status": "PASS",
+    "detail": "D:\\dev\\models\\variants\\scrfd\\pc_ops.onnx (778.4 KB)"
+  },
+  {
+    "name": "edgeface_fp32 存在",
+    "status": "PASS",
+    "detail": "D:\\dev\\models\\onnx\\edgeface_xxs.onnx (5017.6 KB)"
+  },
+  {
+    "name": "edgeface_int8 存在",
+    "status": "PASS",
+    "detail": "D:\\dev\\models\\variants\\edgeface\\pc_ops.onnx (1657.0 KB)"
+  },
+  {
+    "name": "minifas_fp32 存在",
+    "status": "PASS",
+    "detail": "D:\\dev\\models\\onnx\\minifasnetv2.onnx (1702.6 KB)"
+  },
+  {
+    "name": "minifas_int8 存在",
+    "status": "PASS",
+    "detail": "D:\\dev\\models\\variants\\minifas\\pc_ops.onnx (640.3 KB)"
+  },
+  {
+    "name": "scrfd 输入形状",
+    "status": "PASS",
+    "detail": "[('input.1', [1, 3, '?', '?'])]"
+  },
+  {
+    "name": "scrfd 输出是二维 [N,C]",
+    "status": "PASS",
+    "detail": "共 9 个输出，首个 [12800, 1]"
+  },
+  {
+    "name": "edgeface 输入形状",
+    "status": "PASS",
+    "detail": "[('input', [1, 3, 112, 112])]"
+  },
+  {
+    "name": "minifas 输入形状",
+    "status": "PASS",
+    "detail": "[('input', [1, 3, 80, 80])]"
+  },
+  {
+    "name": "检测 image_T1",
+    "status": "PASS",
+    "detail": "fp32=1 int8=1 平均IoU=0.979（期望 1）"
+  },
+  {
+    "name": "检测 image_F1",
+    "status": "PASS",
+    "detail": "fp32=1 int8=1 平均IoU=0.981（期望 1）"
+  },
+  {
+    "name": "检测 image_F2",
+    "status": "PASS",
+    "detail": "fp32=1 int8=1 平均IoU=0.932（期望 1）"
+  },
+  {
+    "name": "检测 office1",
+    "status": "PASS",
+    "detail": "fp32=17 int8=17 平均IoU=0.963（期望 17）"
+  },
+  {
+    "name": "活体 image_T1",
+    "status": "PASS",
+    "detail": "fp32=1.000 int8=1.000 期望=真人"
+  },
+  {
+    "name": "活体 image_F1",
+    "status": "PASS",
+    "detail": "fp32=0.016 int8=0.015 期望=假体"
+  },
+  {
+    "name": "活体 image_F2",
+    "status": "PASS",
+    "detail": "fp32=0.000 int8=0.001 期望=假体"
+  },
+  {
+    "name": "识别 image_T1 余弦",
+    "status": "PASS",
+    "detail": "0.9151"
+  },
+  {
+    "name": "识别 image_F1 余弦",
+    "status": "PASS",
+    "detail": "0.9090"
+  },
+  {
+    "name": "识别 image_F2 余弦",
+    "status": "PASS",
+    "detail": "0.9087"
+  },
+  {
+    "name": "APK 存在",
+    "status": "PASS",
+    "detail": "D:\\dev\\faceguard\\app\\build\\outputs\\apk\\debug\\app-debug.apk (38.3 MB)"
+  },
+  {
+    "name": "APK 内含 6 个模型",
+    "status": "PASS",
+    "detail": "['edgeface_xxs_fp32.onnx', 'edgeface_xxs_int8.onnx', 'minifasnetv2_fp32.onnx', 'minifasnetv2_int8.onnx', 'scrfd_500m_kps_fp32.onnx', 'scrfd_500m_kps_int8.onnx']"
+  },
+  {
+    "name": "APK 仅含 arm64-v8a",
+    "status": "PASS",
+    "detail": "lib 条目 4 个"
+  },
+  {
+    "name": "APK 含 BUILD_TAG",
+    "status": "PASS",
+    "detail": "fg-2026-12-01"
+  },
+  {
+    "name": "APK 声明 :engine 服务",
+    "status": "PASS",
+    "detail": "service=True process=True"
+  },
+  {
+    "name": "assets/scrfd_500m_kps_fp32.onnx",
+    "status": "PASS",
+    "detail": "2524817 vs 2524817"
+  },
+  {
+    "name": "assets/scrfd_500m_kps_int8.onnx",
+    "status": "PASS",
+    "detail": "797097 vs 797097"
+  },
+  {
+    "name": "assets/edgeface_xxs_fp32.onnx",
+    "status": "PASS",
+    "detail": "5138065 vs 5138065"
+  },
+  {
+    "name": "assets/edgeface_xxs_int8.onnx",
+    "status": "PASS",
+    "detail": "1696771 vs 1696771"
+  },
+  {
+    "name": "assets/minifasnetv2_fp32.onnx",
+    "status": "PASS",
+    "detail": "1743495 vs 1743495"
+  },
+  {
+    "name": "assets/minifasnetv2_int8.onnx",
+    "status": "PASS",
+    "detail": "655710 vs 655710"
+  }
+]

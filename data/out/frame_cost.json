@@ -1,0 +1,38 @@
+[
+  {
+    "config": "fp32_640",
+    "size": 640,
+    "faces": 17,
+    "frame_p50_ms": 39.96
+  },
+  {
+    "config": "int8_640",
+    "size": 640,
+    "faces": 17,
+    "frame_p50_ms": 46.89
+  },
+  {
+    "config": "fp32_480",
+    "size": 480,
+    "faces": 16,
+    "frame_p50_ms": 32.25
+  },
+  {
+    "config": "int8_480",
+    "size": 480,
+    "faces": 16,
+    "frame_p50_ms": 39.69
+  },
+  {
+    "config": "fp32_320",
+    "size": 320,
+    "faces": 8,
+    "frame_p50_ms": 31.08
+  },
+  {
+    "config": "int8_320",
+    "size": 320,
+    "faces": 8,
+    "frame_p50_ms": 36.47
+  }
+]
